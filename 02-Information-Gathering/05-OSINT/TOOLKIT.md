@@ -18,9 +18,12 @@
 | Name | URL | 
 | :--- | :--- | 
 | **Epieos** | [epieos.com](https://epieos.com/) |
+| **UserSearch** | [usersearch.com](https://usersearch.com/) |
 | **Hunter.io** | [hunter.io](https://hunter.io/) | 
 | **Phonebook.cz** | [phonebook.cz](https://phonebook.cz/) | 
 | **Namechk** | [namechk.com](https://namechk.com/) |
+
+**UserSearch:** Professional platform for authorized username, email and phone research across public and premium data in one place. Some username searches work without an account; full access requires an approved professional account (18+), and premium data is paid.
 
 ### 2. Breach Data
 > **Focus:** Find old passwords for Password Spraying or Credential Stuffing.
@@ -73,9 +76,12 @@
 | Nome | URL | 
 | :--- | :--- | 
 | **Epieos** | [epieos.com](https://epieos.com/) |
+| **UserSearch** | [usersearch.com](https://usersearch.com/) |
 | **Hunter.io** | [hunter.io](https://hunter.io/) | 
 | **Phonebook.cz** | [phonebook.cz](https://phonebook.cz/) | 
 | **Namechk** | [namechk.com](https://namechk.com/) |
+
+**UserSearch:** Plataforma profissional para pesquisas autorizadas de nomes de usuário, e-mails e telefones, reunindo dados públicos e premium em um só lugar. Algumas pesquisas de nomes de usuário não exigem conta; o acesso completo exige uma conta profissional aprovada (18+), e os dados premium são pagos.
 
 ### 2. Dados de Vazamentos (Breach Data)
 > **Foco:** Encontrar senhas antigas para Password Spraying ou Credential Stuffing.
